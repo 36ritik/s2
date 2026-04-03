@@ -1,0 +1,42 @@
+```php
+# Dependency directories
+vendor/
+composer.lock
+
+# Environment specific files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Cache and temporary files
+.cache/
+tmp/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+target/
+
+# PHP specific
+*.php~
+.htaccess.bak
+
+# Database
+database/seeds/
+database/factories/
+```
